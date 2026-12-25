@@ -8,11 +8,11 @@ members = [
 ]
 
 [patch.crates-io]
-arrow = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-array = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-buffer = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-cast = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-json = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-ipc = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-ord = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
-arrow-schema = { git = "https://github.com/spiceai/arrow-rs.git", rev = "d978333f37f815e84c6f7aa891c76d0758e25a3a" } # branch: sgrebnov/spiceai-60-patches (arrow 60.2.0)
+arrow = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-array = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-buffer = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-cast = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-json = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-ipc = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-ord = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
+arrow-schema = { git = "https://github.com/spiceai/arrow-rs.git", rev = "0a7c3d34825077a17213fcb3511c2979bb8bd9fd" } # branch: spiceai-60 (arrow 60.2.0)
