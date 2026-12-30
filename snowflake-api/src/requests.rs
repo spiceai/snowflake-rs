@@ -34,6 +34,8 @@ pub struct LoginRequestCommon {
 #[serde(rename_all = "SCREAMING_SNAKE_CASE")]
 pub struct SessionParameters {
     pub client_validate_default_parameters: bool,
+    /// Sent with every login, so that a session started after the first one expires has it too.
+    pub timezone: String,
 }
 
 #[derive(Serialize, Debug)]

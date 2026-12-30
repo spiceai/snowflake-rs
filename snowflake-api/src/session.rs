@@ -369,6 +369,7 @@ impl Session {
             login_name: self.username.clone(),
             session_parameters: SessionParameters {
                 client_validate_default_parameters: true,
+                timezone: "UTC".to_string(),
             },
             client_environment: ClientEnvironment {
                 application: "Rust".to_string(),
